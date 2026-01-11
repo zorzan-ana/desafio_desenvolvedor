@@ -12,5 +12,8 @@ public class Main {
         }
 
         System.out.println("Valor da variável SOMA: " + soma); 
+        
+        //Resultado
+        // O valor mostrado no console será 77
     }
 }
